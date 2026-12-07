@@ -11,3 +11,10 @@ Exact text by language:
 - Tajik: “Manzo”, “Идоракунии меҳмонхона”, “Веб · Компютер · Смартфон”, “manzo.tj”. Render Tajik Cyrillic ҳ accurately.
 
 English direction additionally requested restrained lighting, room cards, minimal tiny UI text, and a cohesive minimalist technology presentation. Russian and Tajik directions requested the same palette and device composition.
+
+## v3 (official logo)
+
+`manzo-*-v3.png` = the v2 images with the AI-invented logos (headline and the
+small ones in the laptop sidebar / phone header) painted out and replaced by
+the official Manzo logo (`google_play/graphics/manzo-logo-dark-transparent.png`
+in the pms repo). These are the banners embedded in `index.html`.
