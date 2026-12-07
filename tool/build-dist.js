@@ -26,6 +26,7 @@ const ROOT_EXCLUDE = new Set([
   'dist',
   'tool',
   'src', // Worker source (src/worker.js) — run via `main`, not a static asset
+  'design', // source images for embedded banners — already base64 in index.html
 ]);
 
 fs.rmSync(DIST, { recursive: true, force: true });
