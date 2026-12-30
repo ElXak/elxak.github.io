@@ -1,0 +1,3 @@
+Tool: built-in image_gen
+Prompt: Wide 2:1 EBO CMS portfolio banner. Two overlapping, angled 3D browser windows on midnight navy with blue ambient lighting and soft shadows. Rear browser uses cms-home.png as the homepage reference, showing Smart Security & Lock at cms.elxak.dev. Foreground browser shows a conceptual EBO CMS admin dashboard at cms.elxak.dev/admin, with navy sidebar, blue accents, overview cards, recent pages and activity chart. Crisp interfaces, restrained perspective, no extra devices, no watermark or external headline.
+Note: Admin interface is an illustrative mockup, not an authenticated screenshot.
